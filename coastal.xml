@@ -1,0 +1,1036 @@
+<mujoco model="Coastal 09 | PiPER and Blender">
+  <compiler angle="radian" />
+  <option timestep=".002" integrator="implicitfast" cone="elliptic" impratio="10" />
+  <visual>
+    <global azimuth="87" elevation="-19" offwidth="960" offheight="600" fovy="48" />
+    <map znear=".002" zfar="15" />
+    <headlight ambient=".42 .42 .42" diffuse=".32 .32 .32" />
+    <quality shadowsize="2048" />
+  </visual>
+  <statistic center="1.37 -.32 1.12" extent=".82" />
+  <asset>
+    <texture name="tile" type="2d" file="textures/tiles/white_square_tiles.png" />
+    <material name="tile" texture="tile" texuniform="true" texrepeat="1.5 1.5" specular=".22" />
+    <texture name="floor" type="2d" file="textures/tiles/flower_ceramic.png" />
+    <material name="floor" texture="floor" texuniform="true" texrepeat="1.5 1.5" specular=".22" />
+    <texture name="stone" type="2d" file="textures/marble/marble_5.png" />
+    <material name="stone" texture="stone" texuniform="true" texrepeat="0.7 0.7" specular=".22" />
+    <texture name="blue" type="2d" file="textures/flat/dark_blue.png" />
+    <material name="blue" texture="blue" texuniform="true" texrepeat="1 1" specular=".22" />
+    <material name="gold" rgba=".87 .63 .29 1" specular=".6" />
+    <material name="shadow" rgba=".032 .055 .08 1" specular=".6" />
+    <material name="wood" rgba=".76 .54 .33 1" specular=".6" />
+    <material name="glass" rgba=".63 .84 .96 1" specular=".6" />
+    <material name="white" rgba=".93 .94 .92 1" specular=".6" />
+    <mesh file="fixtures/blenders/Blender015/visuals/blade.obj" name="Blender015_blade_vis" />
+    <mesh file="fixtures/blenders/Blender015/visuals/Body001.obj" name="Blender015_Body001_vis" />
+    <mesh file="fixtures/blenders/Blender015/visuals/knob_speed.obj" name="Blender015_knob_speed_vis" />
+    <mesh file="fixtures/blenders/Blender015/visuals/pitcher.obj" name="Blender015_pitcher_vis" />
+    <mesh file="fixtures/blenders/Blender015/visuals/pitcher_main.obj" name="Blender015_pitcher_main_vis" />
+    <mesh file="fixtures/blenders/Blender015/visuals/power_button.obj" name="Blender015_power_button_vis" />
+    <texture file="fixtures/blenders/Blender015/visuals/T_BC001.png" name="Blender015_Body001_material" type="2d" />
+    <material name="Blender015_Body001_material" rgba="1 1 1 1.0" texture="Blender015_Body001_material" shininess="0.5" specular="0.33333333333333337" />
+    <texture file="fixtures/blenders/Blender015/visuals/T_BC001.png" name="Blender015_knob_speed_material" type="2d" />
+    <material name="Blender015_knob_speed_material" rgba="1 1 1 1.0" texture="Blender015_knob_speed_material" shininess="0.5" specular="0.33333333333333337" />
+    <texture file="fixtures/blenders/Blender015/visuals/T_BC001.png" name="Blender015_pitcher_material" type="2d" />
+    <material name="Blender015_pitcher_material" rgba="1 1 1 1.0" texture="Blender015_pitcher_material" shininess="0.5" specular="0.33333333333333337" />
+    <texture file="fixtures/blenders/Blender015/visuals/T_BC001.png" name="Blender015_blade_material" type="2d" />
+    <material name="Blender015_blade_material" rgba="1 1 1 1.0" texture="Blender015_blade_material" shininess="0.5" specular="0.33333333333333337" />
+    <material name="Blender015_pitcher_main_material" rgba="0.32120847702026367 0.32120847702026367 0.32120847702026367 0.699999988079071" shininess="0.5" specular="0.33333333333333337" />
+    <texture file="fixtures/blenders/Blender015/visuals/T_BC001.png" name="Blender015_power_button_material" type="2d" />
+    <material name="Blender015_power_button_material" rgba="1 1 1 1.0" texture="Blender015_power_button_material" shininess="0.5" specular="0.33333333333333337" />
+    <mesh file="aigen_objs/apple/apple_0/visual/model_normalized_0.obj" name="apple_0_model_normalized_0_vis" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_13.obj" name="apple_0_model_normalized_collision_13._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_15.obj" name="apple_0_model_normalized_collision_15._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_10.obj" name="apple_0_model_normalized_collision_10._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_26.obj" name="apple_0_model_normalized_collision_26._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_25.obj" name="apple_0_model_normalized_collision_25._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_5.obj" name="apple_0_model_normalized_collision_5._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_31.obj" name="apple_0_model_normalized_collision_31._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_3.obj" name="apple_0_model_normalized_collision_3._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_14.obj" name="apple_0_model_normalized_collision_14._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_28.obj" name="apple_0_model_normalized_collision_28._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_11.obj" name="apple_0_model_normalized_collision_11._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_29.obj" name="apple_0_model_normalized_collision_29._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_24.obj" name="apple_0_model_normalized_collision_24._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_1.obj" name="apple_0_model_normalized_collision_1._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_0.obj" name="apple_0_model_normalized_collision_0._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_27.obj" name="apple_0_model_normalized_collision_27._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_9.obj" name="apple_0_model_normalized_collision_9._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_19.obj" name="apple_0_model_normalized_collision_19._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_21.obj" name="apple_0_model_normalized_collision_21._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_30.obj" name="apple_0_model_normalized_collision_30._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_20.obj" name="apple_0_model_normalized_collision_20._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_2.obj" name="apple_0_model_normalized_collision_2._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_7.obj" name="apple_0_model_normalized_collision_7._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_22.obj" name="apple_0_model_normalized_collision_22._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_16.obj" name="apple_0_model_normalized_collision_16._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_8.obj" name="apple_0_model_normalized_collision_8._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_6.obj" name="apple_0_model_normalized_collision_6._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_18.obj" name="apple_0_model_normalized_collision_18._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_17.obj" name="apple_0_model_normalized_collision_17._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_12.obj" name="apple_0_model_normalized_collision_12._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_4.obj" name="apple_0_model_normalized_collision_4._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <mesh file="aigen_objs/apple/apple_0/collision/model_normalized_collision_23.obj" name="apple_0_model_normalized_collision_23._coll" scale="0.07499999999999998 0.07499999999999998 0.07499999999999998" refquat="1.0 0.0 0.0 0.0" />
+    <texture type="2d" name="apple_0_af5c861952ac_apple__3d_asset_0_g_texture_kd" file="aigen_objs/apple/apple_0/visual/af5c861952ac_apple__3d_asset_0_g_texture_kd.png" />
+    <material name="apple_0_Material_0" texture="apple_0_af5c861952ac_apple__3d_asset_0_g_texture_kd" specular="0.5" shininess="0.5" />
+    <mesh file="aigen_objs/banana/banana_0/visual/model_normalized_0.obj" name="banana_0_model_normalized_0_vis" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_13.obj" name="banana_0_model_normalized_collision_13._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_15.obj" name="banana_0_model_normalized_collision_15._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_10.obj" name="banana_0_model_normalized_collision_10._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_26.obj" name="banana_0_model_normalized_collision_26._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_25.obj" name="banana_0_model_normalized_collision_25._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_5.obj" name="banana_0_model_normalized_collision_5._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_31.obj" name="banana_0_model_normalized_collision_31._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_3.obj" name="banana_0_model_normalized_collision_3._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_14.obj" name="banana_0_model_normalized_collision_14._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_28.obj" name="banana_0_model_normalized_collision_28._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_11.obj" name="banana_0_model_normalized_collision_11._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_29.obj" name="banana_0_model_normalized_collision_29._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_24.obj" name="banana_0_model_normalized_collision_24._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_1.obj" name="banana_0_model_normalized_collision_1._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_0.obj" name="banana_0_model_normalized_collision_0._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_27.obj" name="banana_0_model_normalized_collision_27._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_9.obj" name="banana_0_model_normalized_collision_9._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_19.obj" name="banana_0_model_normalized_collision_19._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_21.obj" name="banana_0_model_normalized_collision_21._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_30.obj" name="banana_0_model_normalized_collision_30._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_20.obj" name="banana_0_model_normalized_collision_20._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_2.obj" name="banana_0_model_normalized_collision_2._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_7.obj" name="banana_0_model_normalized_collision_7._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_22.obj" name="banana_0_model_normalized_collision_22._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_16.obj" name="banana_0_model_normalized_collision_16._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_8.obj" name="banana_0_model_normalized_collision_8._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_6.obj" name="banana_0_model_normalized_collision_6._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_18.obj" name="banana_0_model_normalized_collision_18._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_17.obj" name="banana_0_model_normalized_collision_17._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_12.obj" name="banana_0_model_normalized_collision_12._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_4.obj" name="banana_0_model_normalized_collision_4._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <mesh file="aigen_objs/banana/banana_0/collision/model_normalized_collision_23.obj" name="banana_0_model_normalized_collision_23._coll" scale="0.11000000000000001 0.11000000000000001 0.11000000000000001" refquat="0.6935199226610737 0.13794968964147153 0.6935199226610737 0.13794968964147153" />
+    <texture type="2d" name="banana_0_17ff4810576c_banana__3d_asset_0__texture_kd" file="aigen_objs/banana/banana_0/visual/17ff4810576c_banana__3d_asset_0__texture_kd.png" />
+    <material name="banana_0_Material_0" texture="banana_0_17ff4810576c_banana__3d_asset_0__texture_kd" specular="0.5" shininess="0.5" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/freezer0.obj" name="Refrigerator064_freezer0_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/freezer1.obj" name="Refrigerator064_freezer1_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/fridge_drawer0.obj" name="Refrigerator064_fridge_drawer0_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/fridge_left_door.obj" name="Refrigerator064_fridge_left_door_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/fridge_left_door_Clear.obj" name="Refrigerator064_fridge_left_door_Clear_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/fridge_right_door.obj" name="Refrigerator064_fridge_right_door_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/fridge_right_door_Clear.obj" name="Refrigerator064_fridge_right_door_Clear_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/Body001.obj" name="Refrigerator064_Body001_vis" />
+    <mesh file="fixtures/fridges/Refrigerator064/visuals/Body001_Clear.obj" name="Refrigerator064_Body001_Clear_vis" />
+    <texture file="fixtures/fridges/Refrigerator064/visuals/T_BC001.png" name="Refrigerator064_Body001_material" type="2d" />
+    <material name="Refrigerator064_Body001_material" rgba="1 1 1 1.0" texture="Refrigerator064_Body001_material" shininess="2" specular="2" />
+    <texture file="fixtures/fridges/Refrigerator064/visuals/T_BC001.png" name="Refrigerator064_freezer0_material" type="2d" />
+    <material name="Refrigerator064_freezer0_material" rgba="1 1 1 1.0" texture="Refrigerator064_freezer0_material" shininess="2" specular="2" />
+    <texture file="fixtures/fridges/Refrigerator064/visuals/T_BC001.png" name="Refrigerator064_freezer1_material" type="2d" />
+    <material name="Refrigerator064_freezer1_material" rgba="1 1 1 1.0" texture="Refrigerator064_freezer1_material" shininess="2" specular="2" />
+    <texture file="fixtures/fridges/Refrigerator064/visuals/T_BC001.png" name="Refrigerator064_fridge_drawer0_material" type="2d" />
+    <material name="Refrigerator064_fridge_drawer0_material" rgba="1 1 1 1.0" texture="Refrigerator064_fridge_drawer0_material" shininess="0.6585055291652679" specular="0.3103448502657381" />
+    <texture file="fixtures/fridges/Refrigerator064/visuals/T_BC001.png" name="Refrigerator064_fridge_left_door_material" type="2d" />
+    <material name="Refrigerator064_fridge_left_door_material" rgba="1 1 1 1.0" texture="Refrigerator064_fridge_left_door_material" shininess="2" specular="2" />
+    <material name="Refrigerator064_fridge_left_door_Clear_material" rgba="0.749724805355072 0.749724805355072 0.749724805355072 0.699999988079071" shininess="0.2512328028678894" specular="0.3103448502657381" />
+    <texture file="fixtures/fridges/Refrigerator064/visuals/T_BC001.png" name="Refrigerator064_fridge_right_door_material" type="2d" />
+    <material name="Refrigerator064_fridge_right_door_material" rgba="1 1 1 1.0" texture="Refrigerator064_fridge_right_door_material" shininess="2" specular="2" />
+    <material name="Refrigerator064_fridge_right_door_Clear_material" rgba="0.749724805355072 0.749724805355072 0.749724805355072 0.699999988079071" shininess="0.2512328028678894" specular="0.3103448502657381" />
+    <material name="Refrigerator064_Body001_Clear_material" rgba="0.749724805355072 0.749724805355072 0.749724805355072 0.699999988079071" shininess="0.2512328028678894" specular="0.3103448502657381" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/knob_front_center.obj" name="Stovetop011_knob_front_center_vis" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/knob_front_right.obj" name="Stovetop011_knob_front_right_vis" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/knob_left.obj" name="Stovetop011_knob_left_vis" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/knob_rear_center.obj" name="Stovetop011_knob_rear_center_vis" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/knob_rear_right.obj" name="Stovetop011_knob_rear_right_vis" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/Body001.obj" name="Stovetop011_Body001_vis" />
+    <mesh file="fixtures/stovetops/Stovetop011/visuals/Body002.obj" name="Stovetop011_Body002_vis" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_Body001_material" type="2d" />
+    <material name="Stovetop011_Body001_material" rgba="1 1 1 1.0" texture="Stovetop011_Body001_material" shininess="0.4472135901451111" specular="1" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_knob_front_center_material" type="2d" />
+    <material name="Stovetop011_knob_front_center_material" rgba="1 1 1 1.0" texture="Stovetop011_knob_front_center_material" shininess="0.4472135901451111" specular="0.3103448502657381" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_knob_front_right_material" type="2d" />
+    <material name="Stovetop011_knob_front_right_material" rgba="1 1 1 1.0" texture="Stovetop011_knob_front_right_material" shininess="0.4472135901451111" specular="0.3103448502657381" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_knob_left_material" type="2d" />
+    <material name="Stovetop011_knob_left_material" rgba="1 1 1 1.0" texture="Stovetop011_knob_left_material" shininess="0.4472135901451111" specular="0.3103448502657381" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_knob_rear_center_material" type="2d" />
+    <material name="Stovetop011_knob_rear_center_material" rgba="1 1 1 1.0" texture="Stovetop011_knob_rear_center_material" shininess="0.4472135901451111" specular="0.3103448502657381" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_knob_rear_right_material" type="2d" />
+    <material name="Stovetop011_knob_rear_right_material" rgba="1 1 1 1.0" texture="Stovetop011_knob_rear_right_material" shininess="0.4472135901451111" specular="0.3103448502657381" />
+    <texture file="fixtures/stovetops/Stovetop011/visuals/T_BC001.png" name="Stovetop011_Body002_material" type="2d" />
+    <material name="Stovetop011_Body002_material" rgba="1 1 1 1.0" texture="Stovetop011_Body002_material" shininess="0.4472135901451111" specular="5" />
+    <mesh file="fixtures/hoods/RangeHood002/visuals/Body001.obj" name="RangeHood002_Body001_vis" />
+    <mesh file="fixtures/hoods/RangeHood002/visuals/Button001.obj" name="RangeHood002_Button001_vis" />
+    <mesh file="fixtures/hoods/RangeHood002/visuals/Button002.obj" name="RangeHood002_Button002_vis" />
+    <mesh file="fixtures/hoods/RangeHood002/visuals/Button003.obj" name="RangeHood002_Button003_vis" />
+    <mesh file="fixtures/hoods/RangeHood002/visuals/Button004.obj" name="RangeHood002_Button004_vis" />
+    <mesh file="fixtures/hoods/RangeHood002/visuals/Button005.obj" name="RangeHood002_Button005_vis" />
+    <texture file="fixtures/hoods/RangeHood002/visuals/T_BC001.png" name="RangeHood002_Body001_material" type="2d" />
+    <material name="RangeHood002_Body001_material" rgba="1 1 1 1.0" texture="RangeHood002_Body001_material" shininess="0.6021478176116943" specular="0.3103448502657381" />
+    <texture file="fixtures/hoods/RangeHood002/visuals/T_BC001.png" name="RangeHood002_Button001_material" type="2d" />
+    <material name="RangeHood002_Button001_material" rgba="1 1 1 1.0" texture="RangeHood002_Button001_material" shininess="0.6021478176116943" specular="0.3103448502657381" />
+    <texture file="fixtures/hoods/RangeHood002/visuals/T_BC001.png" name="RangeHood002_Button002_material" type="2d" />
+    <material name="RangeHood002_Button002_material" rgba="1 1 1 1.0" texture="RangeHood002_Button002_material" shininess="0.6021478176116943" specular="0.3103448502657381" />
+    <texture file="fixtures/hoods/RangeHood002/visuals/T_BC001.png" name="RangeHood002_Button003_material" type="2d" />
+    <material name="RangeHood002_Button003_material" rgba="1 1 1 1.0" texture="RangeHood002_Button003_material" shininess="0.6021478176116943" specular="0.3103448502657381" />
+    <texture file="fixtures/hoods/RangeHood002/visuals/T_BC001.png" name="RangeHood002_Button004_material" type="2d" />
+    <material name="RangeHood002_Button004_material" rgba="1 1 1 1.0" texture="RangeHood002_Button004_material" shininess="0.6021478176116943" specular="0.3103448502657381" />
+    <texture file="fixtures/hoods/RangeHood002/visuals/T_BC001.png" name="RangeHood002_Button005_material" type="2d" />
+    <material name="RangeHood002_Button005_material" rgba="1 1 1 1.0" texture="RangeHood002_Button005_material" shininess="0.6021478176116943" specular="0.3103448502657381" />
+    <mesh file="fixtures/sinks/Sink012/visuals/handle.obj" name="Sink012_handle_vis" />
+    <mesh file="fixtures/sinks/Sink012/visuals/Body001.obj" name="Sink012_Body001_vis" />
+    <mesh file="fixtures/sinks/Sink012/visuals/spout.obj" name="Sink012_spout_vis" />
+    <texture file="fixtures/sinks/Sink012/visuals/T_BC001.png" name="Sink012_Body001_material" type="2d" />
+    <material name="Sink012_Body001_material" rgba="1 1 1 1.0" texture="Sink012_Body001_material" shininess="0.5" specular="1" />
+    <texture file="fixtures/sinks/Sink012/visuals/T_BC001.png" name="Sink012_handle_material" type="2d" />
+    <material name="Sink012_handle_material" rgba="1 1 1 1.0" texture="Sink012_handle_material" shininess="0.5" specular="1" />
+    <texture file="fixtures/sinks/Sink012/visuals/T_BC001.png" name="Sink012_spout_material" type="2d" />
+    <material name="Sink012_spout_material" rgba="1 1 1 1.0" texture="Sink012_spout_material" shininess="0.5" specular="1" />
+    <mesh file="fixtures/blenders/Blender015/Blender015_Lid/visuals/lid.obj" name="Blender015_Lid_lid_vis" />
+    <texture file="fixtures/blenders/Blender015/Blender015_Lid/visuals/T_BC001.png" name="Blender015_Lid_lid_material" type="2d" />
+    <material name="Blender015_Lid_lid_material" rgba="1 1 1 1.0" texture="Blender015_Lid_lid_material" shininess="0.5" specular="0.33333333333333337" />
+    <material name="gray_mat" rgba="0.59 0.59 0.59 1" />
+    <material name="light_gray_mat" rgba="0.98 0.98 0.98 1" />
+    <material name="light_medium_gray_mat" rgba="0.85 0.85 0.85 1" />
+    <material name="dark_gray_mat" rgba="0.086 0.086 0.086 1" />
+    <material name="darker_gray_mat" rgba="0.14 0.14 0.14 1" />
+    <material name="white_mat" rgba="1 1 1 1" />
+    <material name="red_mat" rgba="0.82 0.15 0.15 1" />
+    <material name="black_mat" rgba="0 0 0 1" />
+    <material name="light_blue" rgba="0.79 0.82 0.93 1" />
+    <mesh file="agilex_piper/assets/link2_0.obj" />
+    <mesh file="agilex_piper/assets/link2_1.obj" />
+    <mesh file="agilex_piper/assets/link2_2.obj" />
+    <mesh file="agilex_piper/assets/link2_3.obj" />
+    <mesh file="agilex_piper/assets/link2_4.obj" />
+    <mesh file="agilex_piper/assets/link2_5.obj" />
+    <mesh file="agilex_piper/assets/link2_6.obj" />
+    <mesh file="agilex_piper/assets/link2_7.obj" />
+    <mesh file="agilex_piper/assets/link2_8.obj" />
+    <mesh file="agilex_piper/assets/link2_9.obj" />
+    <mesh file="agilex_piper/assets/link2_10.obj" />
+    <mesh file="agilex_piper/assets/link2_11.obj" />
+    <mesh file="agilex_piper/assets/link2_12.obj" />
+    <mesh file="agilex_piper/assets/link2_13.obj" />
+    <mesh file="agilex_piper/assets/link2_14.obj" />
+    <mesh file="agilex_piper/assets/link2_15.obj" />
+    <mesh file="agilex_piper/assets/link2_16.obj" />
+    <mesh file="agilex_piper/assets/link2_17.obj" />
+    <mesh file="agilex_piper/assets/link2_18.obj" />
+    <mesh file="agilex_piper/assets/link2_19.obj" />
+    <mesh file="agilex_piper/assets/link2_20.obj" />
+    <mesh file="agilex_piper/assets/link2_21.obj" />
+    <mesh file="agilex_piper/assets/link2_22.obj" />
+    <mesh file="agilex_piper/assets/link2_23.obj" />
+    <mesh file="agilex_piper/assets/link2_24.obj" />
+    <mesh file="agilex_piper/assets/link2_25.obj" />
+    <mesh file="agilex_piper/assets/link2_26.obj" />
+    <mesh file="agilex_piper/assets/link2_27.obj" />
+    <mesh file="agilex_piper/assets/link2_28.obj" />
+    <mesh file="agilex_piper/assets/link2_29.obj" />
+    <mesh file="agilex_piper/assets/link2_30.obj" />
+    <mesh file="agilex_piper/assets/link2_31.obj" />
+    <mesh file="agilex_piper/assets/link3_0.obj" />
+    <mesh file="agilex_piper/assets/link3_1.obj" />
+    <mesh file="agilex_piper/assets/link3_2.obj" />
+    <mesh file="agilex_piper/assets/link3_3.obj" />
+    <mesh file="agilex_piper/assets/link3_4.obj" />
+    <mesh file="agilex_piper/assets/link3_5.obj" />
+    <mesh file="agilex_piper/assets/link3_7.obj" />
+    <mesh file="agilex_piper/assets/link3_8.obj" />
+    <mesh file="agilex_piper/assets/link3_9.obj" />
+    <mesh file="agilex_piper/assets/link3_10.obj" />
+    <mesh file="agilex_piper/assets/link3_11.obj" />
+    <mesh file="agilex_piper/assets/link3_12.obj" />
+    <mesh file="agilex_piper/assets/link3_13.obj" />
+    <mesh file="agilex_piper/assets/link3_14.obj" />
+    <mesh file="agilex_piper/assets/link3_15.obj" />
+    <mesh file="agilex_piper/assets/link3_16.obj" />
+    <mesh file="agilex_piper/assets/link3_17.obj" />
+    <mesh file="agilex_piper/assets/link3_18.obj" />
+    <mesh file="agilex_piper/assets/link3_19.obj" />
+    <mesh file="agilex_piper/assets/link3_20.obj" />
+    <mesh file="agilex_piper/assets/link3_21.obj" />
+    <mesh file="agilex_piper/assets/link3_22.obj" />
+    <mesh file="agilex_piper/assets/link3_23.obj" />
+    <mesh file="agilex_piper/assets/link3_24.obj" />
+    <mesh file="agilex_piper/assets/link3_25.obj" />
+    <mesh file="agilex_piper/assets/link3_26.obj" />
+    <mesh file="agilex_piper/assets/link3_27.obj" />
+    <mesh file="agilex_piper/assets/link3_28.obj" />
+    <mesh file="agilex_piper/assets/link4_2.obj" />
+    <mesh file="agilex_piper/assets/link4_3.obj" />
+    <mesh file="agilex_piper/assets/link4_4.obj" />
+    <mesh file="agilex_piper/assets/link4_5.obj" />
+    <mesh file="agilex_piper/assets/link4_6.obj" />
+    <mesh file="agilex_piper/assets/link5_2.obj" />
+    <mesh file="agilex_piper/assets/link5_3.obj" />
+    <mesh file="agilex_piper/assets/link5_4.obj" />
+    <mesh file="agilex_piper/assets/link5_5.obj" />
+    <mesh file="agilex_piper/assets/link5_6.obj" />
+    <mesh file="agilex_piper/assets/link5_7.obj" />
+    <mesh file="agilex_piper/assets/link5_8.obj" />
+    <mesh name="base_link" file="agilex_piper/assets/base_link.stl" />
+    <mesh name="link1" file="agilex_piper/assets/link1.stl" />
+    <mesh name="link2" file="agilex_piper/assets/link2.stl" />
+    <mesh name="link2_gray" file="agilex_piper/assets/link2_gray.stl" />
+    <mesh name="link3" file="agilex_piper/assets/link3.stl" />
+    <mesh name="link4" file="agilex_piper/assets/link4.stl" />
+    <mesh name="link5" file="agilex_piper/assets/link5.stl" />
+    <mesh file="agilex_piper/assets/link6.stl" />
+    <mesh file="agilex_piper/assets/link7.stl" />
+    <mesh file="agilex_piper/assets/link8.stl" />
+  </asset>
+  <worldbody>
+    <light pos="1.8 -1.5 2.8" dir="-.3 .6 -1" diffuse=".46 .44 .41" directional="true" />
+    <camera name="Kitchen" pos="4.25 -5.77 2.76" xyaxes=".91 .415 0 -.16 .35 .92" fovy="64" />
+    <camera name="Blender" pos="1.55 -1.36 1.49" xyaxes=".98 .20 0 -.08 .39 .91" fovy="45" />
+    <geom type="box" pos="3.04 -3 3.05" size="3.04 3.02 0.05" material="white" />
+    <geom type="box" pos="3.04 -3 -0.02" size="3.04 3.0 0.02" material="floor" />
+    <geom type="box" pos="3.04 0.02 1.5" size="3.04 1.5 0.02" material="tile" euler="1.5707963267948966 0.0 0.0" />
+    <geom type="box" pos="-0.02 -3 1.5" size="1.5 3.0 0.02" material="tile" euler="0.0 1.5707963267948966 0.0" />
+    <geom type="box" pos="6.1 -3 1.5" size="1.5 3.0 0.02" material="tile" euler="0.0 1.5707963267948966 0.0" />
+    <geom type="box" pos="0.325 -4.38 0.46" size="0.325 0.0175 0.43" material="blue" />
+    <body pos="3.04 0 0" euler="0.0 0.0 0.0">
+      <geom type="box" pos="0 -0.325 0.9" size="3.04 0.325 0.02" material="stone" name="worktop" />
+      <geom type="box" pos="0 -0.28 0.035" size="3.04 0.28 0.035" material="shadow" />
+      <geom type="box" pos="0 -0.305 0.475" size="3.04 0.305 0.41" material="blue" />
+      <geom type="box" pos="-2.7866666666666666 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-3.005 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-2.7866666666666666 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-2.5683333333333334 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-2.7866666666666666 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-2.7866666666666666 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-2.8546666666666667 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-2.7186666666666666 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-2.2800000000000002 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-2.4983333333333335 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-2.2800000000000002 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-2.061666666666667 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-2.2800000000000002 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-2.2800000000000002 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-2.3480000000000003 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-2.212 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.7733333333333332 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-1.9916666666666665 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.7733333333333332 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.555 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.7733333333333332 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.7733333333333332 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-1.8413333333333333 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.7053333333333331 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.2666666666666666 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-1.4849999999999999 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.2666666666666666 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.0483333333333333 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.2666666666666666 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.2666666666666666 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-1.3346666666666667 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.1986666666666665 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.7599999999999998 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-0.9783333333333332 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.7599999999999998 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.5416666666666664 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.7599999999999998 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.7599999999999998 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.8279999999999998 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.6919999999999997 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.25333333333333297 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-0.47166666666666635 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.25333333333333297 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.034999999999999615 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.25333333333333297 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.25333333333333297 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.32133333333333297 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.18533333333333296 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.2533333333333334 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="0.03500000000000006 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.2533333333333334 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.4716666666666668 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.2533333333333334 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.2533333333333334 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.1853333333333334 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.3213333333333334 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.7600000000000002 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="0.5416666666666669 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.7600000000000002 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.9783333333333336 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.7600000000000002 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.7600000000000002 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.6920000000000002 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.8280000000000003 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.2666666666666666 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="1.0483333333333333 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.2666666666666666 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.4849999999999999 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.2666666666666666 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.2666666666666666 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="1.1986666666666665 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.3346666666666667 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.7733333333333334 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="1.5550000000000002 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.7733333333333334 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.9916666666666667 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.7733333333333334 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.7733333333333334 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="1.7053333333333334 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.8413333333333335 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="2.2800000000000002 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="2.061666666666667 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="2.2800000000000002 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="2.4983333333333335 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="2.2800000000000002 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="2.2800000000000002 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="2.212 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="2.3480000000000003 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="2.786666666666667 -0.619 0.475" size="0.25033333333333335 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="2.568333333333334 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="2.786666666666667 -0.633 0.09699999999999998" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="3.0050000000000003 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="2.786666666666667 -0.633 0.853" size="0.19133333333333336 0.006 0.027" material="blue" />
+      <geom type="box" pos="2.786666666666667 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="2.718666666666667 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="2.854666666666667 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+    </body>
+    <body pos="0 -2.525 0" euler="0.0 0.0 1.5707963267948966">
+      <geom type="box" pos="-1.4325 -0.325 0.9" size="0.4425 0.325 0.02" material="stone" />
+      <geom type="box" pos="0.8075 -0.325 0.9" size="1.0675 0.325 0.02" material="stone" />
+      <geom type="box" pos="-0.625 -0.065 0.9" size="0.365 0.065 0.02" material="stone" />
+      <geom type="box" pos="-0.625 -0.5900000000000001 0.9" size="0.365 0.06 0.02" material="stone" />
+      <geom type="box" pos="0 -0.28 0.035" size="1.875 0.28 0.035" material="shadow" />
+      <geom type="box" pos="0 -0.305 0.31499999999999995" size="1.875 0.305 0.24999999999999997" material="blue" />
+      <geom type="box" pos="-1.6071428571428572 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-1.84 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.6071428571428572 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.3742857142857143 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.6071428571428572 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.6071428571428572 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-1.6751428571428573 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.5391428571428571 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.0714285714285714 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-1.3042857142857143 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.0714285714285714 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.8385714285714285 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.0714285714285714 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.0714285714285714 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-1.1394285714285715 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.0034285714285713 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.5357142857142858 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-0.7685714285714287 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.5357142857142858 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.30285714285714294 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.5357142857142858 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.5357142857142858 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.6037142857142859 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.4677142857142858 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.0 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-0.23285714285714285 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.0 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.23285714285714285 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.0 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.0 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.068 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.068 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.5357142857142856 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="0.3028571428571427 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.5357142857142856 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.7685714285714285 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.5357142857142856 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.5357142857142856 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.4677142857142856 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.6037142857142856 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.0714285714285712 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="0.8385714285714283 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.0714285714285712 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.304285714285714 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.0714285714285712 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.0714285714285712 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="1.0034285714285711 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.1394285714285712 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.6071428571428572 -0.619 0.475" size="0.26485714285714285 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="1.3742857142857143 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.6071428571428572 -0.633 0.09699999999999998" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.84 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.6071428571428572 -0.633 0.853" size="0.20585714285714285 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.6071428571428572 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="1.5391428571428571 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.6751428571428573 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+    </body>
+    <body pos="1.95 -4.4 0" euler="0.0 0.0 3.141592653589793">
+      <geom type="box" pos="0 -0.325 0.9" size="1.3 0.325 0.02" material="stone" name="peninsula" />
+      <geom type="box" pos="0 -0.28 0.035" size="1.3 0.28 0.035" material="shadow" />
+      <geom type="box" pos="0 -0.305 0.475" size="1.3 0.305 0.41" material="blue" />
+      <geom type="box" pos="-1.04 -0.619 0.475" size="0.257 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-1.2650000000000001 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.04 -0.633 0.09699999999999998" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.8150000000000001 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-1.04 -0.633 0.853" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.04 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-1.108 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.972 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.52 -0.619 0.475" size="0.257 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-0.745 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.52 -0.633 0.09699999999999998" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.29500000000000004 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="-0.52 -0.633 0.853" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.52 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.5880000000000001 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.452 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.0 -0.619 0.475" size="0.257 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="-0.225 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.0 -0.633 0.09699999999999998" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.225 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.0 -0.633 0.853" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.0 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.068 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.068 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.52 -0.619 0.475" size="0.257 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="0.29500000000000004 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.52 -0.633 0.09699999999999998" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.745 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="0.52 -0.633 0.853" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.52 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.452 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.5880000000000001 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.0399999999999998 -0.619 0.475" size="0.257 0.009 0.40599999999999997" material="blue" />
+      <geom type="box" pos="0.8149999999999998 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.0399999999999998 -0.633 0.09699999999999998" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.265 -0.633 0.475" size="0.0275 0.006 0.40499999999999997" material="blue" />
+      <geom type="box" pos="1.0399999999999998 -0.633 0.853" size="0.198 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.0399999999999998 -0.666 0.7849999999999999" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.9719999999999998 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.1079999999999999 -0.648 0.7849999999999999" size="0.0055 0.018 0.006" material="gold" />
+    </body>
+    <body pos="1.05 0 0" euler="0.0 0.0 0.0">
+      <geom type="box" pos="0 -0.2 1.85" size="0.65 0.2 0.46" material="blue" />
+      <geom type="box" pos="-0.43333333333333335 -0.40900000000000003 1.85" size="0.21366666666666667 0.009 0.456" material="blue" />
+      <geom type="box" pos="-0.615 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.43333333333333335 -0.42300000000000004 1.4220000000000002" size="0.15466666666666667 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.2516666666666667 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.43333333333333335 -0.42300000000000004 2.278" size="0.15466666666666667 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.43333333333333335 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.5013333333333334 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.36533333333333334 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.0 -0.40900000000000003 1.85" size="0.21366666666666667 0.009 0.456" material="blue" />
+      <geom type="box" pos="-0.18166666666666667 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.0 -0.42300000000000004 1.4220000000000002" size="0.15466666666666667 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.18166666666666667 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.0 -0.42300000000000004 2.278" size="0.15466666666666667 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.0 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.068 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.068 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.43333333333333346 -0.40900000000000003 1.85" size="0.21366666666666667 0.009 0.456" material="blue" />
+      <geom type="box" pos="0.2516666666666668 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.43333333333333346 -0.42300000000000004 1.4220000000000002" size="0.15466666666666667 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.6150000000000001 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.43333333333333346 -0.42300000000000004 2.278" size="0.15466666666666667 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.43333333333333346 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.36533333333333345 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.5013333333333334 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+    </body>
+    <body pos="4.2 0 0" euler="0.0 0.0 0.0">
+      <geom type="box" pos="0 -0.2 1.85" size="1.4 0.2 0.46" material="blue" />
+      <geom type="box" pos="-1.1666666666666665 -0.40900000000000003 1.85" size="0.2303333333333333 0.009 0.456" material="blue" />
+      <geom type="box" pos="-1.3649999999999998 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-1.1666666666666665 -0.42300000000000004 1.4220000000000002" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.9683333333333333 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-1.1666666666666665 -0.42300000000000004 2.278" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="-1.1666666666666665 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-1.2346666666666666 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-1.0986666666666665 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.7 -0.40900000000000003 1.85" size="0.2303333333333333 0.009 0.456" material="blue" />
+      <geom type="box" pos="-0.8983333333333332 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.7 -0.42300000000000004 1.4220000000000002" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.5016666666666667 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.7 -0.42300000000000004 2.278" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.7 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.768 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.6319999999999999 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.2333333333333334 -0.40900000000000003 1.85" size="0.2303333333333333 0.009 0.456" material="blue" />
+      <geom type="box" pos="-0.4316666666666667 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.2333333333333334 -0.42300000000000004 1.4220000000000002" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.03500000000000009 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.2333333333333334 -0.42300000000000004 2.278" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.2333333333333334 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.3013333333333334 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.1653333333333334 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.23333333333333317 -0.40900000000000003 1.85" size="0.2303333333333333 0.009 0.456" material="blue" />
+      <geom type="box" pos="0.034999999999999865 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.23333333333333317 -0.42300000000000004 1.4220000000000002" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.4316666666666665 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.23333333333333317 -0.42300000000000004 2.278" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.23333333333333317 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.16533333333333317 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.3013333333333332 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.6999999999999997 -0.40900000000000003 1.85" size="0.2303333333333333 0.009 0.456" material="blue" />
+      <geom type="box" pos="0.5016666666666665 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.6999999999999997 -0.42300000000000004 1.4220000000000002" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.898333333333333 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.6999999999999997 -0.42300000000000004 2.278" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.6999999999999997 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.6319999999999997 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.7679999999999998 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.1666666666666665 -0.40900000000000003 1.85" size="0.2303333333333333 0.009 0.456" material="blue" />
+      <geom type="box" pos="0.9683333333333333 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="1.1666666666666665 -0.42300000000000004 1.4220000000000002" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.3649999999999998 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="1.1666666666666665 -0.42300000000000004 2.278" size="0.1713333333333333 0.006 0.027" material="blue" />
+      <geom type="box" pos="1.1666666666666665 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="1.0986666666666665 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="1.2346666666666666 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+    </body>
+    <body pos="0 -1.4 0" euler="0.0 0.0 1.5707963267948966">
+      <geom type="box" pos="0 -0.2 1.6900000000000002" size="0.75 0.2 0.30000000000000004" material="blue" />
+      <geom type="box" pos="-0.5 -0.40900000000000003 1.85" size="0.247 0.009 0.456" material="blue" />
+      <geom type="box" pos="-0.715 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.5 -0.42300000000000004 1.4220000000000002" size="0.188 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.28500000000000003 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="-0.5 -0.42300000000000004 2.278" size="0.188 0.006 0.027" material="blue" />
+      <geom type="box" pos="-0.5 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.5680000000000001 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="-0.432 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.0 -0.40900000000000003 1.85" size="0.247 0.009 0.456" material="blue" />
+      <geom type="box" pos="-0.215 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.0 -0.42300000000000004 1.4220000000000002" size="0.188 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.215 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.0 -0.42300000000000004 2.278" size="0.188 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.0 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="-0.068 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.068 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.5 -0.40900000000000003 1.85" size="0.247 0.009 0.456" material="blue" />
+      <geom type="box" pos="0.28500000000000003 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.5 -0.42300000000000004 1.4220000000000002" size="0.188 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.715 -0.42300000000000004 1.85" size="0.0275 0.006 0.455" material="blue" />
+      <geom type="box" pos="0.5 -0.42300000000000004 2.278" size="0.188 0.006 0.027" material="blue" />
+      <geom type="box" pos="0.5 -0.456 1.4900000000000002" size="0.083 0.007 0.007" material="gold" />
+      <geom type="box" pos="0.432 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+      <geom type="box" pos="0.5680000000000001 -0.438 1.4900000000000002" size="0.0055 0.018 0.006" material="gold" />
+    </body>
+    <geom type="box" pos="1.18 -4.8149999999999995 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="1.18 -4.525 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="1.47 -4.8149999999999995 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="1.47 -4.525 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="1.325 -4.67 0.65" size="0.195 0.195 0.03" material="wood" />
+    <geom type="box" pos="1.83 -4.8149999999999995 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="1.83 -4.525 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="2.12 -4.8149999999999995 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="2.12 -4.525 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="1.975 -4.67 0.65" size="0.195 0.195 0.03" material="wood" />
+    <geom type="box" pos="2.48 -4.8149999999999995 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="2.48 -4.525 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="2.77 -4.8149999999999995 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="2.77 -4.525 0.32" size="0.017 0.017 0.32" material="wood" />
+    <geom type="box" pos="2.625 -4.67 0.65" size="0.195 0.195 0.03" material="wood" />
+    <geom type="box" pos="0.01 -3.3 1.72" size="0.009 1.0 0.625" material="glass" />
+    <geom type="box" pos="0.035 -4.3 1.72" size="0.03 0.025 0.65" material="white" />
+    <geom type="box" pos="0.035 -3.3 1.72" size="0.03 0.025 0.65" material="white" />
+    <geom type="box" pos="0.035 -2.3 1.72" size="0.03 0.025 0.65" material="white" />
+    <geom type="box" pos="0.035 -3.3 1.09" size="0.03 1.0 0.0275" material="white" />
+    <geom type="box" pos="0.035 -3.3 1.72" size="0.03 1.0 0.0275" material="white" />
+    <geom type="box" pos="0.035 -3.3 2.35" size="0.03 1.0 0.0275" material="white" />
+    <geom type="box" pos="5.69 -0.9 1.16" size="0.39 0.26 1.15" material="blue" />
+    <geom type="box" pos="5.69 -2.3 1.16" size="0.39 0.26 1.15" material="blue" />
+    <geom type="box" pos="5.69 -3.16 1.16" size="0.39 0.595 1.15" material="blue" />
+    <body name="Blender015" pos="1.12 -0.27 1.0746015000751217" euler="0.0 0.0 0.0">
+      <geom mesh="Blender015_Body001_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_Body001_material" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.04280856 -0.05737055 -0.09167306" size="0.013396352529525757 0.0077486238442361355 0.006119240075349808" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.04280856 -0.05737055 -0.11913420" size="0.013396353460848331 0.0077486238442361355 0.007200401276350021" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.00132513 -0.05934339 -0.10264585" size="0.02963782288134098 0.009721463546156883 0.02329988218843937" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.04288949 -0.05737055 -0.10600674" size="0.015503577888011932 0.0077486238442361355 0.019938983023166656" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.00057280 -0.05737055 -0.14032202" size="0.057547878473997116 0.0077486238442361355 0.013972078450024128" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.00057280 -0.05737055 -0.07073684" size="0.05754786357283592 0.0077486238442361355 0.015359555371105671" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.07594047 -0.05768858 -0.10481217" size="0.020235484465956688 0.008066640235483646 0.04907001182436943" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.01801905 0.01927943 -0.10481217" size="0.07815690338611603 0.06847110390663147 0.04907036945223808" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <body>
+        <geom mesh="Blender015_knob_speed_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_knob_speed_material" contype="0" conaffinity="0" mass="0" />
+        <geom type="box" pos="0.00443760 -0.08127745 -0.10438756" size="0.004442211706191301 0.005708749406039715 0.011259826831519604" quat="0.8617826700210571 0.0 0.5072776675224304 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="cylinder" pos="0.00442496 -0.07349149 -0.10450585" size="0.013652672059834003 0.002001713728532195" quat="0.7071067094802856 -0.7071068286895752 -1.5700929612083792e-16 -2.2148510003422914e-23" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      </body>
+      <body>
+        <geom mesh="Blender015_pitcher_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_pitcher_material" contype="0" conaffinity="0" mass="0" />
+        <geom type="box" pos="0.06702685 0.01176525 0.01491736" size="0.016262676566839218 0.006255174987018108 0.00810184981673956" quat="0.9880656599998474 9.18393884873699e-16 -0.15403316915035248 -2.0695718916385886e-08" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="box" pos="0.08345240 0.01176526 0.07628109" size="0.046001095324754715 0.006255174987018108 0.008101828396320343" quat="0.6722349524497986 -0.0 -0.7403379082679749 -0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="box" pos="0.08549953 0.01176527 0.02507146" size="0.010042424313724041 0.006255174987018108 0.008101828396320343" quat="0.5120910406112671 -2.831900499148353e-14 0.8589311838150024 1.1540498690010281e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="box" pos="0.07592823 0.01176525 0.12210338" size="0.007123907096683979 0.006255174987018108 0.008101827464997768" quat="0.924427330493927 4.577533759485795e-15 0.38135823607444763 5.1238849607671e-08" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="box" pos="0.06323670 0.01176525 0.12484078" size="0.011389952152967453 0.00625518849119544 0.008101827464997768" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="cylinder" pos="-0.01913705 0.01130384 -0.04567479" size="0.057082075625658035 0.0033115732949227095" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <geom type="cylinder" pos="-0.01913705 0.01130384 -0.02962197" size="0.03111385926604271 0.0028781581204384565" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        <body>
+          <geom mesh="Blender015_blade_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_blade_material" contype="0" conaffinity="0" mass="0" />
+          <geom type="cylinder" pos="-0.01985569 0.01151934 -0.00260079" size="0.031107977032661438 0.01745898835361004" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        </body>
+        <body>
+          <geom mesh="Blender015_pitcher_main_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_pitcher_main_material" contype="0" conaffinity="0" mass="0" />
+          <geom type="box" pos="-0.06493741 -0.02314594 0.04992246" size="0.010820484720170498 0.004392159171402454 0.10428368300199509" quat="0.15854039788246155 -0.011242268607020378 -0.016341591253876686 0.9871532320976257" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.08192925 -0.00992281 0.05005512" size="0.018552463501691818 0.00687137758359313 0.10428374260663986" quat="0.6167187094688416 -0.020293697714805603 -0.015907641500234604 0.7867611646652222" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.08192924 0.02797900 0.05005512" size="0.018552463501691818 0.006871377117931843 0.10428369790315628" quat="0.7867610454559326 -0.01590763032436371 -0.020293693989515305 0.6167188882827759" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="0.04137836 0.02797901 0.05005512" size="0.018552463501691818 0.00687137758359313 0.10428374260663986" quat="0.6167187094688416 0.020293697714805603 0.015907639637589455 0.7867611646652222" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="0.04137835 -0.00992281 0.05005512" size="0.018552463501691818 0.006871377117931843 0.10428369790315628" quat="0.7867610454559326 0.01590762846171856 0.020293695852160454 0.6167188882827759" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.03922635 -0.05097453 0.05005549" size="0.018552469089627266 0.006871378514915705 0.10428374260663986" quat="0.1202380582690239 0.0031013989355415106 -0.02559821680188179 0.9924101829528809" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.00132453 -0.05097452 0.05005549" size="0.018552463501691818 0.006871378049254417 0.10428374260663986" quat="0.12023793905973434 0.0031014170963317156 0.02559821866452694 -0.9924101829528809" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.03922635 0.07256541 0.05005549" size="0.018552463501691818 0.006871378049254417 0.10428374260663986" quat="0.12023793905973434 -0.0031014170963317156 -0.02559821866452694 -0.9924101829528809" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.06717034 0.04331690 0.05011496" size="0.010820485651493073 0.00687137758359313 0.10428371280431747" quat="0.9920954704284668 -0.028778061270713806 -0.023127730935811996 0.11993123590946198" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.05269967 0.05761696 0.05008059" size="0.010820483788847923 0.006871378049254417 0.10428372770547867" quat="0.7913755178451538 -0.031811874359846115 -0.004071452189236879 0.6104885339736938" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="0.01685444 0.05816995 0.04986232" size="0.0108204809948802 0.0038403382059186697 0.10428372770547867" quat="0.7988603115081787 -0.008304612711071968 0.009356268681585789 -0.6013864874839783" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="0.02540475 0.04411304 0.05000789" size="0.010820484720170498 0.003954439423978329 0.10428377240896225" quat="0.98287034034729 -0.01843164674937725 0.011580768041312695 -0.18300819396972656" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="0.02259981 -0.02351927 0.05009124" size="0.010820482857525349 0.00687137758359313 0.10428374260663986" quat="0.13653036952018738 -0.02827528864145279 0.020484836772084236 -0.9900203943252563" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="0.01514084 -0.03400934 0.05003687" size="0.010820485651493073 0.006871379446238279 0.10428374260663986" quat="0.5283477902412415 -0.008006410673260689 0.024510914459824562 -0.8486363887786865" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.05371759 -0.03128948 0.05009218" size="0.010820485651493073 0.006871378514915705 0.10428375005722046" quat="0.5689519047737122 0.0023401062935590744 -0.03543747961521149 0.8216035962104797" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+          <geom type="box" pos="-0.00132453 0.07256541 0.05005549" size="0.018552463501691818 0.006871378049254417 0.10428374260663986" quat="0.12023793905973434 -0.0031014170963317156 0.02559821866452694 0.9924101829528809" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+        </body>
+      </body>
+      <body>
+        <geom mesh="Blender015_power_button_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_power_button_material" contype="0" conaffinity="0" mass="0" />
+        <geom type="box" pos="-0.04165496 -0.06482500 -0.10450555" size="0.011368107050657272 0.002875008387491107 0.005622407887130976" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      </body>
+    </body>
+    <body name="apple" pos="1.34 -0.49 0.9609766063981989" euler="0.0 0.0 0.0">
+      <freejoint />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="apple_0_model_normalized_0_vis" conaffinity="0" contype="0" group="1" material="apple_0_Material_0" mass="0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_13._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_15._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_10._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_26._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_25._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_5._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_31._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_3._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_14._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_28._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_11._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_29._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_24._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_1._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_0._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_27._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_9._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_19._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_21._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_30._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_20._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_2._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_7._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_22._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_16._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_8._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_6._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_18._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_17._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_12._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_4._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="apple_0_model_normalized_collision_23._coll" group="3" rgba="0 0 0 0" />
+    </body>
+    <body name="banana" pos="1.54 -0.44 0.9553401150027251" euler="0.0 0.0 0.4363323129985824">
+      <freejoint />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="banana_0_model_normalized_0_vis" conaffinity="0" contype="0" group="1" material="banana_0_Material_0" mass="0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_13._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_15._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_10._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_26._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_25._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_5._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_31._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_3._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_14._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_28._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_11._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_29._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_24._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_1._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_0._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_27._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_9._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_19._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_21._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_30._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_20._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_2._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_7._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_22._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_16._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_8._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_6._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_18._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_17._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_12._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_4._coll" group="3" rgba="0 0 0 0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="650" friction="1 .005 .002" type="mesh" mesh="banana_0_model_normalized_collision_23._coll" group="3" rgba="0 0 0 0" />
+    </body>
+    <body name="Refrigerator064" pos="5.65 -1.58 0.8150550222685596" euler="0.0 0.0 -1.5707963267948966">
+      <geom mesh="Refrigerator064_Body001_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_Body001_material" contype="0" conaffinity="0" mass="0" />
+      <body>
+        <geom mesh="Refrigerator064_freezer0_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_freezer0_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Refrigerator064_freezer1_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_freezer1_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Refrigerator064_fridge_drawer0_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_fridge_drawer0_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Refrigerator064_fridge_left_door_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_fridge_left_door_material" contype="0" conaffinity="0" mass="0" />
+        <body>
+          <geom mesh="Refrigerator064_fridge_left_door_Clear_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_fridge_left_door_Clear_material" contype="0" conaffinity="0" mass="0" />
+        </body>
+      </body>
+      <body>
+        <geom mesh="Refrigerator064_fridge_right_door_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_fridge_right_door_material" contype="0" conaffinity="0" mass="0" />
+        <body>
+          <geom mesh="Refrigerator064_fridge_right_door_Clear_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_fridge_right_door_Clear_material" contype="0" conaffinity="0" mass="0" />
+        </body>
+      </body>
+      <body>
+        <geom mesh="Refrigerator064_Body001_Clear_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Refrigerator064_Body001_Clear_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+    </body>
+    <body name="Stovetop011" pos="2.2 -0.32 0.94" euler="0.0 0.0 0.0">
+      <geom mesh="Stovetop011_Body001_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_Body001_material" contype="0" conaffinity="0" mass="0" />
+      <body>
+        <geom mesh="Stovetop011_knob_front_center_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_knob_front_center_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Stovetop011_knob_front_right_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_knob_front_right_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Stovetop011_knob_left_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_knob_left_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Stovetop011_knob_rear_center_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_knob_rear_center_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Stovetop011_knob_rear_right_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_knob_rear_right_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Stovetop011_Body002_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Stovetop011_Body002_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+    </body>
+    <body name="RangeHood002" pos="2.2 -0.25 1.95" euler="0.0 0.0 0.0">
+      <geom mesh="RangeHood002_Body001_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" material="RangeHood002_Body001_material" contype="0" conaffinity="0" mass="0" />
+      <body>
+        <geom mesh="RangeHood002_Button001_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" material="RangeHood002_Button001_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="RangeHood002_Button002_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" material="RangeHood002_Button002_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="RangeHood002_Button003_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" material="RangeHood002_Button003_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="RangeHood002_Button004_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" material="RangeHood002_Button004_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="RangeHood002_Button005_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" material="RangeHood002_Button005_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+    </body>
+    <body name="Sink012" pos="0.33 -3.15 0.92" euler="0.0 0.0 1.5707963267948966">
+      <geom mesh="Sink012_Body001_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Sink012_Body001_material" contype="0" conaffinity="0" mass="0" />
+      <body>
+        <geom mesh="Sink012_handle_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Sink012_handle_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <body>
+        <geom mesh="Sink012_spout_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Sink012_spout_material" contype="0" conaffinity="0" mass="0" />
+      </body>
+    </body>
+    <body name="Blender015_Lid" pos="1.10047983 -0.25736414 1.2276521200751216" euler="0.0 0.0 0.0">
+      <geom mesh="Blender015_Lid_lid_vis" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" material="Blender015_Lid_lid_material" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0.010996883735060692 0.047959111630916595 0.004224015399813652" size="0.0047276318073272705 0.005228041671216488 0.002289771568030119" quat="-4.822165351470176e-07 -0.7957519888877869 -0.6056226491928101 -4.227601095863065e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.019033167511224747 0.04460060968995094 0.004224025644361973" size="0.004306779243052006 0.005228040274232626 0.0022897720336914062" quat="-5.636180731016793e-07 -0.9001869559288025 -0.43550369143486023 -3.0400710215872095e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.010996883735060692 0.047959111630916595 0.004224015399813652" size="0.0047276318073272705 0.005228041671216488 0.0022897718008607626" quat="0.7957519888877869 0.0 0.0 -0.6056226491928101" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.019033169373869896 0.04460060968995094 0.004224025644361973" size="0.004306779243052006 0.005228039808571339 0.0022897720336914062" quat="0.9001870155334473 0.0 0.0 -0.4355035126209259" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-1.3417750244215654e-09 -2.012662481121197e-09 0.004224025644361973" size="0.029880311340093613 0.029880311340093613 0.0023101004771888256" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.03773421421647072 0.008652335964143276 -0.0068616983480751514" size="0.0037196988705545664 0.004113419912755489 0.00835223775357008" quat="9.384868349116005e-08 0.13444244861602783 0.9909213781356812 6.328863264570828e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.03509174659848213 0.014975287951529026 -0.006861676927655935" size="0.0033885734155774117 0.004113419912755489 0.008352239616215229" quat="2.2936870891498984e-07 0.3285808861255646 0.9444758296012878 5.975713293082663e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.03773421421647072 -0.008652329444885254 -0.0068617090582847595" size="0.0037196986377239227 0.004113421775400639 0.008352238684892654" quat="-0.9909214973449707 -0.0 0.0 -0.13444161415100098" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.035091742873191833 -0.014975277706980705 -0.006861676927655935" size="0.003388571785762906 0.004113419447094202 0.008352239616215229" quat="-0.9444758892059326 -0.0 0.0 -0.3285806477069855" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.038471754640340805 7.379763022896668e-09 -0.006861676927655935" size="0.003854212583974004 0.0060139000415802 0.008352239616215229" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.008652341552078724 -0.03773422911763191 -0.0068616983480751514" size="0.0037196995690464973 0.004113418981432915 0.00835223775357008" quat="-4.2276008116459707e-07 0.6056227087974548 -0.7957519292831421 4.822165351470176e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.014975289814174175 -0.03509175404906273 -0.006861676927655935" size="0.0033885727170854807 0.004113419447094202 0.008352239616215229" quat="-3.0400710215872095e-07 0.43550366163253784 -0.9001869559288025 5.636180731016793e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.008652335964143276 -0.03773422911763191 -0.0068617090582847595" size="0.0037196995690464973 0.004113421309739351 0.008352238684892654" quat="-0.6056227087974548 -0.0 0.0 -0.7957519292831421" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.014975292608141899 -0.03509175777435303 -0.006861676927655935" size="0.0033885734155774117 0.004113420378416777 0.008352239616215229" quat="-0.43550387024879456 -0.0 0.0 -0.9001868367195129" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-2.6835500488431308e-09 -0.038471758365631104 -0.006861676927655935" size="0.006013908889144659 0.003854206996038556 0.008352239616215229" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.0 0.03696770593523979 0.004224025644361973" size="0.027345970273017883 0.006957711186259985 0.002310100942850113" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.03773421421647072 -0.008652345277369022 -0.0068616983480751514" size="0.0037196981720626354 0.004113420844078064 0.00835223775357008" quat="-6.328863833005016e-07 -0.9909214973449707 0.13444188237190247 9.384830690351009e-08" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.03509175404906273 -0.014975294470787048 -0.006861676927655935" size="0.003388573182746768 0.004113419912755489 0.008352239616215229" quat="-5.975713293082663e-07 -0.9444758892059326 0.32858073711395264 2.2936863786071626e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.03773421421647072 0.008652335964143276 -0.0068617090582847595" size="0.0037196986377239227 0.004113419912755489 0.008352238684892654" quat="0.1344417780637741 0.0 0.0 -0.9909214973449707" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.03509174659848213 0.014975291676819324 -0.006861676927655935" size="0.0033885727170854807 0.004113419912755489 0.008352239616215229" quat="0.3285807967185974 0.0 0.0 -0.9444758892059326" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.038471758365631104 0.0 -0.006861676927655935" size="0.003854211652651429 0.006013901438564062 0.008352239616215229" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.008652344346046448 0.03773420676589012 -0.0068616983480751514" size="0.0037196986377239227 0.004113420378416777 0.00835223775357008" quat="-4.822165351470176e-07 -0.7957519888877869 -0.6056226491928101 -4.227601095863065e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.014975294470787048 0.03509174659848213 -0.006861676927655935" size="0.0033885727170854807 0.004113419447094202 0.008352239616215229" quat="-5.636180731016793e-07 -0.9001869559288025 -0.43550366163253784 -3.040070453153021e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.008652341552078724 0.03773420676589012 -0.0068617090582847595" size="0.0037196986377239227 0.004113420378416777 0.008352238684892654" quat="0.7957519888877869 0.0 0.0 -0.6056226491928101" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.014975286088883877 0.035091742873191833 -0.006861676927655935" size="0.003388573182746768 0.004113419912755489 0.008352239616215229" quat="0.9001870155334473 0.0 0.0 -0.4355035126209259" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-1.3417750244215654e-09 -2.012662481121197e-09 -0.006861676927655935" size="0.03385908156633377 0.021236956119537354 0.008426396176218987" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.0 0.04889652132987976 0.004224025644361973" size="0.007643497083336115 0.004898594692349434 0.0022897720336914062" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="cylinder" pos="0.0 -2.012662481121197e-09 0.005619504489004612" size="0.015405668877065182 0.007780520245432854" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="1.3417750244215654e-09 -4.025324962242394e-09 -0.006861676927655935" size="0.021236946806311607 0.033859070390462875 0.008426396176218987" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="1.3417750244215654e-09 0.038471754640340805 -0.006861676927655935" size="0.0060139065608382225 0.0038542088586837053 0.008352239616215229" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.047959111630916595 0.010996876284480095 0.004224015399813652" size="0.004727631341665983 0.005228041671216488 0.002289771568030119" quat="9.384870480744212e-08 0.13444244861602783 0.9909213781356812 6.328863264570828e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.04460061341524124 0.019033167511224747 0.004224025644361973" size="0.00430678017437458 0.005228040739893913 0.0022897720336914062" quat="2.2936895049952e-07 0.32858121395111084 0.9444757103919983 5.975712156214286e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.047959111630916595 -0.0109968651086092 0.004224015399813652" size="0.004727630876004696 0.005228041671216488 0.0022897718008607626" quat="-0.9909214973449707 -0.0 0.0 -0.13444161415100098" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.04460061714053154 -0.01903315633535385 0.004224025644361973" size="0.004306779243052006 0.005228039808571339 0.0022897720336914062" quat="-0.9444760084152222 -0.0 0.0 -0.32858043909072876" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.03696770593523979 7.379763022896668e-09 0.004224025644361973" size="0.006957677658647299 0.027345960959792137 0.002310101641342044" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.04889652132987976 1.0063312849695194e-08 0.004224025644361973" size="0.0048985895700752735 0.007643499411642551 0.0022897720336914062" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.010996878147125244 -0.047959111630916595 0.004224015399813652" size="0.004727630410343409 0.005228041671216488 0.002289771568030119" quat="-4.2276013800801593e-07 0.6056227087974548 -0.7957519292831421 4.822164783035987e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-0.019033163785934448 -0.04460061714053154 0.004224025644361973" size="0.004306779243052006 0.005228040739893913 0.0022897720336914062" quat="-3.040070737370115e-07 0.43550366163253784 -0.9001869559288025 5.636180731016793e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="cylinder" pos="0.0 -2.012662481121197e-09 0.013892319984734058" size="0.018358664587140083 0.001486250082962215" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.010996868833899498 -0.047959111630916595 0.004224015399813652" size="0.004727630876004696 0.005228041671216488 0.0022897718008607626" quat="-0.6056227087974548 -0.0 0.0 -0.7957519292831421" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.019033165648579597 -0.04460062086582184 0.004224025644361973" size="0.004306779243052006 0.005228040739893913 0.0022897720336914062" quat="-0.43550387024879456 -0.0 0.0 -0.9001868367195129" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-5.3671000976862615e-09 -0.03696770593523979 0.004224025644361973" size="0.027345973998308182 0.006957724690437317 0.002310102107003331" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="-5.3671000976862615e-09 -0.04889652505517006 0.004224025644361973" size="0.007643495220690966 0.0048985895700752735 0.0022897720336914062" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.047959111630916595 -0.010996882803738117 0.004224015399813652" size="0.004727629944682121 0.005228040739893913 0.002289771568030119" quat="-6.328863833005016e-07 -0.9909214973449707 0.13444194197654724 9.384831400893745e-08" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.04460061341524124 -0.019033167511224747 0.004224025644361973" size="0.004306779243052006 0.005228040739893913 0.0022897720336914062" quat="-5.975713861516851e-07 -0.9444759488105774 0.3285806179046631 2.2936855259558797e-07" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.047959111630916595 0.010996874421834946 0.004224015399813652" size="0.004727629479020834 0.005228041205555201 0.0022897718008607626" quat="0.1344417780637741 0.0 0.0 -0.9909214973449707" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.04460061341524124 0.019033167511224747 0.004224025644361973" size="0.00430678017437458 0.005228039808571339 0.0022897720336914062" quat="0.3285807967185974 0.0 0.0 -0.9444758892059326" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.03696770593523979 -1.3417750244215654e-09 0.004224025644361973" size="0.006957676727324724 0.027345960959792137 0.002310102339833975" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+      <geom type="box" pos="0.04889652132987976 6.708875122107827e-10 0.004224025644361973" size="0.0048985895700752735 0.007643497548997402 0.0022897720336914062" quat="1.0 0.0 0.0 0.0" rgba="0 0 0 0" group="3" density="650" friction="1 .005 .002" />
+    </body>
+    <body name="base_link" childclass="piper" gravcomp="1" pos="1.64 -.36 .92" euler="0 0 -2.81">
+      <inertial pos="-0.00979275 1.82906e-06 0.04101" quat="0.692988 -0.137524 -0.137826 0.69416" mass="0.162549" diaginertia="0.000269445 0.000227478 0.000221437" />
+      <geom class="visual" density="0" mesh="base_link" material="gray_mat" />
+      <geom class="collision" mesh="base_link" />
+      <body name="link1" pos="0 0 0.123" quat="0.707105 0 0 -0.707108" gravcomp="1">
+        <inertial pos="0.00131676 0.000310289 -0.00922875" quat="0.557105 0.432155 0.377373 0.600388" mass="0.097868" diaginertia="9.25942e-05 8.3083e-05 7.69469e-05" />
+        <joint name="joint1" axis="0 0 1" range="-2.618 2.618" />
+        <geom class="visual" density="0" mesh="link1" material="gray_mat" />
+        <geom class="collision" mesh="link1" />
+        <body name="link2" quat="0.6823479231196046 0.18546852715593903 -0.6823513943963233 -0.18547051467649037" gravcomp="1">
+          <inertial pos="0.148794 -0.00242027 0.00175155" quat="-0.0249063 0.70684 0.00803509 0.706889" mass="0.290889" diaginertia="0.00177549 0.00173142 0.00014552" />
+          <joint name="joint2" axis="0 0 1" range="-1.04 2.1" />
+          <geom mesh="link2_0" material="gray_mat" class="visual" />
+          <geom mesh="link2_1" material="darker_gray_mat" class="visual" />
+          <geom mesh="link2_2" material="darker_gray_mat" class="visual" />
+          <geom mesh="link2_3" material="dark_gray_mat" class="visual" />
+          <geom mesh="link2_4" material="dark_gray_mat" class="visual" />
+          <geom mesh="link2_5" material="red_mat" class="visual" />
+          <geom mesh="link2_6" material="dark_gray_mat" class="visual" />
+          <geom mesh="link2_7" material="gray_mat" class="visual" />
+          <geom mesh="link2_8" material="red_mat" class="visual" />
+          <geom mesh="link2_9" material="red_mat" class="visual" />
+          <geom mesh="link2_10" material="gray_mat" class="visual" />
+          <geom mesh="link2_11" material="red_mat" class="visual" />
+          <geom mesh="link2_12" material="red_mat" class="visual" />
+          <geom mesh="link2_13" material="red_mat" class="visual" />
+          <geom mesh="link2_14" material="red_mat" class="visual" />
+          <geom mesh="link2_15" material="red_mat" class="visual" />
+          <geom mesh="link2_16" material="red_mat" class="visual" />
+          <geom mesh="link2_17" material="red_mat" class="visual" />
+          <geom mesh="link2_18" material="red_mat" class="visual" />
+          <geom mesh="link2_19" material="red_mat" class="visual" />
+          <geom mesh="link2_20" material="red_mat" class="visual" />
+          <geom mesh="link2_21" material="gray_mat" class="visual" />
+          <geom mesh="link2_22" material="red_mat" class="visual" />
+          <geom mesh="link2_23" material="red_mat" class="visual" />
+          <geom mesh="link2_24" material="red_mat" class="visual" />
+          <geom mesh="link2_25" material="dark_gray_mat" class="visual" />
+          <geom mesh="link2_26" material="red_mat" class="visual" />
+          <geom mesh="link2_27" material="darker_gray_mat" class="visual" />
+          <geom mesh="link2_28" material="darker_gray_mat" class="visual" />
+          <geom mesh="link2_29" material="darker_gray_mat" class="visual" />
+          <geom mesh="link2_30" material="darker_gray_mat" class="visual" />
+          <geom mesh="link2_31" material="light_medium_gray_mat" class="visual" />
+          <geom mesh="link2" class="collision" />
+          <body name="link3" pos="0.28358 0.028726 0" quat="0.9509434501057414 0.0 0.0 -0.3093647599533423" gravcomp="1">
+            <inertial pos="-0.0996835 0.0349477 0.000508026" quat="0.0777021 0.702287 -0.0990541 0.700674" mass="0.290848" diaginertia="0.000241946 0.000222224 0.000100384" />
+            <joint name="joint3" pos="0 0 0" axis="0 0 1" range="-1.967 0.73" />
+            <geom mesh="link3_0" material="darker_gray_mat" class="visual" />
+            <geom mesh="link3_1" material="red_mat" class="visual" />
+            <geom mesh="link3_2" material="gray_mat" class="visual" />
+            <geom mesh="link3_3" material="gray_mat" class="visual" />
+            <geom mesh="link3_4" material="gray_mat" class="visual" />
+            <geom mesh="link3_5" material="gray_mat" class="visual" />
+            <geom mesh="link3_7" material="darker_gray_mat" class="visual" />
+            <geom mesh="link3_8" material="white_mat" class="visual" />
+            <geom mesh="link3_9" material="red_mat" class="visual" />
+            <geom mesh="link3_10" material="white_mat" class="visual" />
+            <geom mesh="link3_11" material="white_mat" class="visual" />
+            <geom mesh="link3_12" material="white_mat" class="visual" />
+            <geom mesh="link3_13" material="white_mat" class="visual" />
+            <geom mesh="link3_14" material="gray_mat" class="visual" />
+            <geom mesh="link3_15" material="gray_mat" class="visual" />
+            <geom mesh="link3_16" material="gray_mat" class="visual" />
+            <geom mesh="link3_17" material="gray_mat" class="visual" />
+            <geom mesh="link3_18" material="gray_mat" class="visual" />
+            <geom mesh="link3_19" material="gray_mat" class="visual" />
+            <geom mesh="link3_20" material="gray_mat" class="visual" />
+            <geom mesh="link3_21" material="gray_mat" class="visual" />
+            <geom mesh="link3_22" material="gray_mat" class="visual" />
+            <geom mesh="link3_23" material="gray_mat" class="visual" />
+            <geom mesh="link3_24" material="gray_mat" class="visual" />
+            <geom mesh="link3_25" material="gray_mat" class="visual" />
+            <geom mesh="link3_26" material="gray_mat" class="visual" />
+            <geom mesh="link3_27" material="gray_mat" class="visual" />
+            <geom mesh="link3_28" material="gray_mat" class="visual" />
+            <geom mesh="link3" class="collision" />
+            <body name="link4" pos="-0.24221 0.068514 0" quat="0.544767 -0.544769 -0.450809 0.450808" gravcomp="1">
+              <inertial pos="0.000276465 -0.00102804 -0.00472831" quat="0.492305 0.505285 0.503294 0.499017" mass="0.127087" diaginertia="4.87057e-05 4.10595e-05 3.82001e-05" />
+              <joint name="joint4" axis="0 0 1" range="-1.832 1.832" />
+              <geom mesh="link4_2" material="gray_mat" class="visual" />
+              <geom mesh="link4_3" material="darker_gray_mat" class="visual" />
+              <geom mesh="link4_4" material="gray_mat" class="visual" />
+              <geom mesh="link4_5" material="gray_mat" class="visual" />
+              <geom mesh="link4_6" material="gray_mat" class="visual" />
+              <geom mesh="link4" class="collision" />
+              <body name="link5" quat="0.6617775866663356 0.661780394357923 -0.2490960275971074 0.24909497077398735" gravcomp="1">
+                <inertial pos="8.82262e-05 0.0566829 -0.0019612" quat="0.507447 0.490986 0.506887 0.494466" mass="0.144711" diaginertia="0.001 0.001 0.001" />
+                <joint name="joint5" axis="0 0 1" range="-1.94 0.5" />
+                <geom mesh="link5_2" material="black_mat" class="visual" />
+                <geom mesh="link5_3" material="black_mat" class="visual" />
+                <geom mesh="link5_4" material="darker_gray_mat" class="visual" />
+                <geom mesh="link5_5" material="gray_mat" class="visual" />
+                <geom mesh="link5_6" material="light_gray_mat" class="visual" />
+                <geom mesh="link5_7" material="gray_mat" class="visual" />
+                <geom mesh="link5_8" material="gray_mat" class="visual" />
+                <geom mesh="link5" class="collision" />
+                <body name="link6" pos="0 0.091 0.0014165" quat="0 0 -0.707105 -0.707108" gravcomp="1">
+                  <inertial pos="0.0010312 0.0121761 0.0315481" quat="0.0230402 0.707091 0.0373344 0.70576" mass="1.2" diaginertia="0.001 0.001 0.001" />
+                  <joint name="joint6" axis="0 0 1" range="-3.14 3.14" />
+                  <geom quat="0.707105 0 0 0.707108" mesh="link6" material="gray_mat" class="visual" />
+                  <geom quat="0.707105 0 0 0.707108" mesh="link6" class="collision" />
+                  <body name="link7" pos="-1.125385921345602e-09 -0.020999999999810975 0.13503008909548986" quat="1.89468e-08 1.89469e-08 0.707108 0.707105" gravcomp="1">
+                    <inertial pos="-0.000277778 -0.0467673 -0.00921029" quat="0.46134 0.536174 -0.553273 0.439968" mass="0.0264823" diaginertia="0.001 0.001 0.001" />
+                    <joint name="joint7" axis="0 0 -1" class="finger" range="-0.021 0.014000000000000002" />
+                    <geom mesh="link7" material="gray_mat" class="visual" />
+                    <geom type="box" size=".012 .015 .0025" pos="0 -0.015 -0.0025" rgba="1 0 0 .2" class="collision" />
+                    <geom type="box" size=".015 .015 .0025" pos="0 -0.045 -0.0025" rgba="0 0 1 .2" class="collision" />
+                  </body>
+                  <body name="link8" pos="1.125385921345602e-09 0.020999999999810975 0.13503008909548986" quat="1.89468e-08 -1.89469e-08 -0.707108 0.707105" gravcomp="1">
+                    <inertial pos="0.000277817 0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="0.001 0.001 0.001" />
+                    <joint name="joint8" axis="0 0 1" class="finger" range="-0.014000000000000002 0.021" />
+                    <geom mesh="link8" material="gray_mat" class="visual" />
+                    <geom type="box" size=".012 .015 .0025" pos="0 0.015 -0.0025" rgba="1 0 0 .2" class="collision" />
+                    <geom type="box" size=".015 .015 .0025" pos="0 0.045 -0.0025" rgba="0 0 1 .2" class="collision" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <default>
+    <default class="piper">
+      <joint frictionloss="0.3" armature="0.005" />
+      <position inheritrange="1" forcerange="-100 100" />
+      <default class="finger">
+        <joint frictionloss="0" type="slide" />
+        <position forcerange="-10 10" />
+      </default>
+      <default class="visual">
+        <geom group="2" type="mesh" contype="0" conaffinity="0" density="0" />
+      </default>
+      <default class="collision">
+        <geom group="3" type="capsule" />
+      </default>
+    </default>
+  </default>
+  <contact>
+    <exclude body1="base_link" body2="link1" />
+  </contact>
+  <equality>
+    <joint joint1="joint8" joint2="joint7" polycoef="0 -1 0 0 0" />
+  </equality>
+  <actuator>
+    <position name="joint1" joint="joint1" class="piper" kp="80" kv="5" />
+    <position name="joint2" joint="joint2" class="piper" kp="80" kv="5" />
+    <position name="joint3" joint="joint3" class="piper" kp="80" kv="5" />
+    <position name="joint4" joint="joint4" class="piper" kp="40" kv="5" />
+    <position name="joint5" joint="joint5" class="piper" kp="10" kv="1.5" />
+    <position name="joint6" joint="joint6" class="piper" kp="10" kv="1.5" />
+    <position name="gripper" joint="joint7" class="finger" kp="40" kv="5" />
+  </actuator>
+</mujoco>

@@ -1,8 +1,18 @@
-# Coastal Kitchen · AgileX PiPER
+# 피지컬 인공지능 부트캠프 (Physical AI Bootcamp)
+
+부트캠프에서 배운 개념과 실습 코드, 프로젝트를 주제별로 기록합니다.
+
+## 실습 목록
+
+| 주제 | 실습 | 파일 |
+| --- | --- | --- |
+| MuJoCo 시뮬레이션 | Coastal 주방에 PiPER 로봇팔과 물체 배치하기 | [coastal.xml](coastal.xml) |
+
+## MuJoCo 실습 · Coastal 주방과 AgileX PiPER
 
 ![MuJoCo scene](preview.png)
 
-## 실행
+### 실행 방법
 
 Python 3.12 환경에서 저장소 최상위 폴더를 열고 실행하세요.
 
@@ -13,7 +23,7 @@ python -m mujoco.viewer --mjcf=coastal.xml
 
 카메라 0은 주방 전체, 1은 블렌더 주변을 보여 줍니다. 사과와 바나나는 자유롭게 움직이며 PiPER의 6개 팔 관절과 그리퍼를 제어할 수 있습니다. 자동 집기와 블렌더 작동은 포함하지 않습니다.
 
-## Sources and modifications
+### 모델 출처와 변경 사항
 
 Standalone MJCF adaptation of RoboCasa test layout009 and style009. Cabinetry, walls, seating and window rebuilt using primitives. Static appliances, no blending logic. Free apple and banana with supplied collision meshes. AgileX PiPER with a fixed base and working position actuators.
 Reference https://robocasa.ai/docs/build/html/assets/scenes.html
